@@ -29,4 +29,4 @@
 ---
 
 ### How to reach me
-- [Email](moadchahti@gmail.com)
+- [moadchahti@gmail.com](moadchahti@gmail.com)
